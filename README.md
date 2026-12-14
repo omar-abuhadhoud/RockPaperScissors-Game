@@ -1,22 +1,24 @@
-# Rock Paper Scissors (Console Edition) 🎮
+# Rock Paper Scissors
 
-A lightweight, interactive console application that recreates the classic "Rock, Paper, Scissors" game. Built using **C++**, this project demonstrates fundamental programming concepts such as control structures, pseudo-random number generation, and user input validation.
+A console Rock Paper Scissors game against the computer, written in C++ while
+learning the basics (enums, functions, loops and random numbers).
 
-## 💻 Project Overview
+## What it does
 
-This application runs in a CLI (Command Line Interface) environment where the user engages in a match against the computer. The system ensures fair play and unpredictability by utilizing the system time to seed the opponent's logic.
+- Asks how many rounds you want to play, from 1 to 10.
+- Each round you pick 1 (Rock), 2 (Paper) or 3 (Scissors). The computer picks at
+  random using `rand()` seeded with the current time.
+- After each round it shows both choices and whether you won, lost or drew, and
+  changes the console background colour to match (green for a win, red for a loss, yellow for a draw).
+- When the rounds are done it prints how many rounds you won, the computer won and
+  were drawn, and who won the game overall.
+- It then asks if you want to play again. Scores start from zero for each new game.
 
-## 🚀 Key Features
+Menu input is only checked for range. Typing a letter instead of a number is not
+handled.
 
-* **Game Loop Architecture:** Implements a persistent loop structure allowing users to play multiple rounds continuously without restarting the application.
-* **Randomization Engine:** Utilizes the C++ Standard Library to generate unpredictable moves for the computer opponent, ensuring every round is unique.
-* **Score Tracking:** A dynamic scoring system that persists throughout the session, tracking User Wins, Computer Wins, and Draws.
-* **Input Validation:** Robust error handling that prevents application crashes by rejecting invalid characters or out-of-bounds menu selections.
-* **Win Logic:** Modular decision-making algorithms to determine the winner based on standard game rules.
+## Running it
 
-## 🛠 Tech Stack
-
-* **Language:** C++
-* **Environment:** Visual Studio (MSVC)
-* **Interface:** Command Line / Console
-* **Concepts:** Procedural Programming, Standard I/O
+The project was made in Visual Studio 2022. Open `RockPaperScissorsGame.sln`, build
+and run. It uses Windows console commands (`cls`, `color`, `pause`), so it is meant
+to be run on Windows.
